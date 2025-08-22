@@ -1,4 +1,3 @@
-import React from 'react';
 import { ExternalLink, Github, Eye } from 'lucide-react';
 
 const Projects = () => {
